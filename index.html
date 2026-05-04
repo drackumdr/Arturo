@@ -3,43 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AR Maquetas | Arturo Rodríguez · Maquetista Profesional en Guadalajara</title>
-<meta name="description" content="Maquetas arquitectónicas profesionales en Guadalajara. Proyectos residenciales, corporativos e institucionales. Escalas 1:25 a 1:1000. Cotiza en 24 horas.">
+<title>AR Maquetas | Arturo Rodriguez - Version Moderna</title>
+<meta name="description" content="Maquetas arquitectonicas profesionales en Guadalajara. Proyectos residenciales, corporativos e institucionales. Escalas 1:25 a 1:1000. Cotiza en 24 horas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": ["LocalBusiness","Person"],
-  "name": "AR Maquetas — Arturo Rodríguez",
-  "jobTitle": "Maquetista Profesional",
-  "telephone": "+523345678901",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Guadalajara",
-    "addressRegion": "Jalisco",
-    "addressCountry": "MX"
-  },
-  "url": "https://armaquetas.mx"
-}
-</script>
-
 <style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+*, *::before, *::after { box-sizing: border-box; }
 
 :root {
-  --c-black:   #0D0D0D;
-  --c-dark:    #1A1A1A;
-  --c-gray:    #4A4A4A;
-  --c-silver:  #B8B8B8;
-  --c-surface: #F2F2F0;
-  --c-white:   #FFFFFF;
-  --c-accent:  #C8A96E;
-  --c-accent-d:#B0913A;
-  --nav-h:     70px;
+  --ink: #14213d;
+  --muted: #667085;
+  --line: #d9e2ec;
+  --paper: #fffaf1;
+  --surface: #ffffff;
+  --soft: #f3f8fb;
+  --aqua: #16a3a8;
+  --aqua-dark: #08777c;
+  --coral: #f56f5f;
+  --sun: #f9c74f;
+  --leaf: #5cbb73;
+  --nav-h: 74px;
+  --shadow: 0 22px 60px rgba(20, 33, 61, 0.14);
 }
 
 html {
@@ -48,1204 +35,1253 @@ html {
 }
 
 body {
-  font-family: 'Inter', sans-serif;
-  font-size: 16px;
-  color: var(--c-black);
-  background: var(--c-white);
-  cursor: crosshair;
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(249, 199, 79, 0.24), transparent 34rem),
+    linear-gradient(180deg, #f8fcff 0%, #fffaf1 44%, #ffffff 100%);
+  font-family: "Manrope", Arial, sans-serif;
   overflow-x: hidden;
 }
 
-img { display: block; width: 100%; height: 100%; object-fit: cover; }
-
-a { text-decoration: none; color: inherit; }
-
-/* ─── FADE-UP ANIMATION ─── */
-.fade-up {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
-}
-.fade-up.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* ─── LABEL ─── */
-.eyebrow {
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--c-silver);
+img {
   display: block;
-  margin-bottom: 20px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
-.eyebrow.dark { color: var(--c-silver); }
-.eyebrow.light { color: var(--c-gray); }
 
-/* ─── NAVBAR ─── */
-#navbar {
+a { color: inherit; text-decoration: none; }
+
+.page-shell {
+  min-height: 100vh;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  color: var(--aqua-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--coral);
+}
+
+.section {
+  padding: 104px 28px;
+}
+
+.section-inner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.section-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(280px, 0.55fr);
+  gap: 42px;
+  align-items: end;
+  margin-bottom: 42px;
+}
+
+h1, h2, h3, p { margin: 0; }
+
+h1, h2 {
+  font-family: "Newsreader", Georgia, serif;
+  letter-spacing: 0;
+}
+
+h2 {
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 0.98;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.nav {
   position: fixed;
-  top: 0; left: 0; right: 0;
-  z-index: 1000;
+  inset: 16px 20px auto;
+  z-index: 20;
+  height: var(--nav-h);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 60px;
-  height: var(--nav-h);
-  transition: background 0.45s ease, border-color 0.45s ease;
-  border-bottom: 0.5px solid transparent;
+  gap: 24px;
+  padding: 0 14px 0 24px;
+  border: 1px solid rgba(217, 226, 236, 0.85);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 12px 35px rgba(20, 33, 61, 0.08);
+  backdrop-filter: blur(18px);
 }
 
-#navbar.scrolled {
-  background: var(--c-black);
-  border-bottom-color: rgba(184,184,184,0.2);
-}
-
-.nav-logo {
+.brand {
   display: flex;
-  align-items: baseline;
-  gap: 10px;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
 }
-.nav-logo .ar {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 28px;
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  color: white;
+  background: linear-gradient(135deg, var(--aqua), var(--leaf));
+  box-shadow: 0 10px 22px rgba(22, 163, 168, 0.28);
+}
+
+.brand small {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 11px;
   font-weight: 700;
-  color: var(--c-white);
-  line-height: 1;
-}
-.nav-logo .maquetas {
-  font-family: 'Inter', sans-serif;
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 4px;
+  letter-spacing: 1.8px;
   text-transform: uppercase;
-  color: var(--c-silver);
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 40px;
+  gap: 6px;
   list-style: none;
+  margin: 0;
+  padding: 0;
 }
+
 .nav-links a {
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--c-silver);
-  transition: color 0.3s;
-}
-.nav-links a:hover { color: var(--c-accent); }
-
-/* ─── HERO ─── */
-#hero {
-  position: relative;
-  height: 100vh;
-  min-height: 700px;
-  background: var(--c-black);
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  overflow: hidden;
-}
-#hero-bg {
-  position: absolute;
-  inset: 0;
-  background-image: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1400&q=85');
-  background-size: cover;
-  background-position: center;
-  opacity: 0.4;
-  transition: transform 0.1s linear;
-}
-.hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 60px;
-  width: 100%;
-}
-.hero-eyebrow {
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  color: var(--c-silver);
-  margin-bottom: 32px;
-}
-.hero-h1 {
-  font-family: 'Cormorant Garamond', serif;
-  font-weight: 600;
-  color: var(--c-white);
-  line-height: 0.95;
-  margin-bottom: 32px;
-}
-.hero-h1 .line1 { font-size: clamp(60px, 8vw, 100px); display: block; }
-.hero-h1 .line2 { font-size: clamp(48px, 6vw, 80px); display: block; color: var(--c-accent); }
-
-.hero-p {
-  font-size: 15px;
-  line-height: 1.8;
-  color: rgba(255,255,255,0.65);
-  max-width: 460px;
-  margin-bottom: 40px;
-}
-.btn-outline {
-  display: inline-block;
-  padding: 14px 32px;
-  border: 0.5px solid var(--c-accent);
-  color: var(--c-accent);
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  transition: background 0.45s ease, color 0.45s ease;
-  cursor: crosshair;
-}
-.btn-outline:hover { background: var(--c-accent); color: var(--c-black); }
-
-.hero-scroll {
-  position: absolute;
-  bottom: 40px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-}
-.scroll-line {
-  width: 0.5px;
-  height: 50px;
-  background: var(--c-silver);
-  animation: scrollPulse 2s infinite;
-  transform-origin: top;
-}
-@keyframes scrollPulse {
-  0%,100%{transform:scaleY(1);opacity:.6}
-  50%{transform:scaleY(0.5);opacity:1}
-}
-.scroll-label {
-  font-size: 9px;
-  font-weight: 500;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--c-silver);
+  min-height: 40px;
+  padding: 0 13px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 800;
+  transition: color 0.2s ease, background 0.2s ease;
 }
 
-/* ─── SECTIONS ─── */
-.section {
-  padding: 120px 60px;
-}
-.section-inner {
-  max-width: 1200px;
-  margin: 0 auto;
+.nav-links a:hover {
+  color: var(--ink);
+  background: #eef8f8;
 }
 
-.section-header { margin-bottom: 60px; }
-.section-header h2 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(36px, 4vw, 56px);
-  font-weight: 600;
-  line-height: 1.1;
-}
-
-/* ─── PORTFOLIO ─── */
-#portafolio { background: var(--c-white); }
-
-.filter-bar {
-  display: flex;
-  gap: 32px;
-  margin-bottom: 48px;
-  border-bottom: 0.5px solid var(--c-silver);
-  padding-bottom: 20px;
-}
-.filter-btn {
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--c-gray);
-  background: none;
-  border: none;
-  cursor: crosshair;
-  padding: 4px 0;
-  transition: color 0.3s;
-  position: relative;
-}
-.filter-btn::after {
-  content: '';
-  position: absolute;
-  bottom: -2px;
-  left: 0;
-  width: 0;
-  height: 1px;
-  background: var(--c-accent);
-  transition: width 0.3s ease;
-}
-.filter-btn.active { color: var(--c-accent); }
-.filter-btn.active::after { width: 100%; }
-.filter-btn:hover { color: var(--c-accent); }
-
-/* Asymmetric grid */
-.portfolio-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: auto;
-  gap: 4px;
-}
-
-.p-item {
-  position: relative;
-  overflow: hidden;
-  cursor: crosshair;
-  transition: opacity 0.45s ease;
-}
-.p-item.hidden { opacity: 0.15; pointer-events: none; }
-
-/* Row 1 */
-.p-item:nth-child(1) { grid-column: span 2; height: 400px; }
-.p-item:nth-child(2) { grid-column: span 1; height: 400px; }
-/* Row 2 */
-.p-item:nth-child(3),
-.p-item:nth-child(4),
-.p-item:nth-child(5) { height: 280px; }
-/* Row 3 */
-.p-item:nth-child(6) { grid-column: span 1; height: 400px; }
-.p-item:nth-child(7) { grid-column: span 2; height: 400px; }
-/* Row 4 */
-.p-item:nth-child(8),
-.p-item:nth-child(9),
-.p-item:nth-child(10) { height: 280px; }
-/* Row 5 (overflow) */
-.p-item:nth-child(11),
-.p-item:nth-child(12) { height: 280px; }
-
-.p-item img {
-  transition: transform 0.7s ease;
-}
-.p-item:hover img { transform: scale(1.04); }
-
-.p-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(13,13,13,0);
-  display: flex;
-  flex-direction: column;
+.quote-link {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.45s ease;
-  padding: 20px;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 8px;
+  color: white;
+  background: var(--ink);
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 14px 24px rgba(20, 33, 61, 0.18);
 }
-.p-item:hover .p-overlay { background: rgba(13,13,13,0.55); }
 
-.p-title {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 18px;
-  font-weight: 600;
-  color: var(--c-white);
-  text-align: center;
-  opacity: 0;
-  transform: translateY(12px);
-  transition: opacity 0.4s 0.05s, transform 0.4s 0.05s;
-}
-.p-item:hover .p-title { opacity: 1; transform: translateY(0); }
-
-.p-scale {
-  font-size: 10px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--c-accent);
-  margin-top: 6px;
-  opacity: 0;
-  transition: opacity 0.4s 0.1s;
-}
-.p-item:hover .p-scale { opacity: 1; }
-
-.portfolio-cta {
-  text-align: center;
-  margin-top: 72px;
-  padding-top: 72px;
-  border-top: 0.5px solid var(--c-silver);
-}
-.portfolio-cta p {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 28px;
-  font-weight: 400;
-  color: var(--c-black);
-  margin-bottom: 24px;
-}
-.btn-solid {
-  display: inline-block;
-  padding: 16px 40px;
-  background: var(--c-accent);
-  color: var(--c-black);
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  border: none;
-  cursor: crosshair;
-  transition: background 0.3s;
-}
-.btn-solid:hover { background: var(--c-accent-d); }
-
-/* ─── ABOUT ─── */
-#acerca { background: var(--c-surface); }
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: center;
-}
-.about-img-wrap {
+.hero {
   position: relative;
-  height: 560px;
+  min-height: 100vh;
+  display: grid;
+  align-items: center;
+  padding: 128px 28px 72px;
   overflow: hidden;
+  isolation: isolate;
 }
-.about-img-wrap::after {
-  content: '';
+
+.hero::before {
+  content: "";
   position: absolute;
-  bottom: -20px;
-  right: -20px;
-  width: 60%;
-  height: 60%;
-  border: 0.5px solid var(--c-accent);
-  z-index: 0;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    linear-gradient(105deg, rgba(248, 252, 255, 0.96) 0%, rgba(255, 250, 241, 0.88) 45%, rgba(255, 250, 241, 0.48) 100%),
+    linear-gradient(180deg, rgba(22, 163, 168, 0.16) 0%, rgba(245, 111, 95, 0.1) 100%),
+    url("https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1800&q=85");
+  background-size: cover;
+  background-position: center right;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(20, 33, 61, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 33, 61, 0.045) 1px, transparent 1px),
+    linear-gradient(135deg, transparent 0 62%, rgba(249, 199, 79, 0.32) 62% 68%, transparent 68%),
+    linear-gradient(135deg, transparent 0 72%, rgba(22, 163, 168, 0.24) 72% 77%, transparent 77%);
+  background-size: 44px 44px, 44px 44px, 100% 100%, 100% 100%;
+  mask-image: linear-gradient(90deg, black 0%, black 66%, transparent 100%);
   pointer-events: none;
 }
 
-.about-text p {
-  font-size: 15px;
-  line-height: 1.85;
-  color: var(--c-gray);
-  margin-bottom: 20px;
+.hero-inner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(420px, 0.7fr);
+  gap: 54px;
+  align-items: center;
 }
-.about-text p:first-of-type {
+
+.hero h1 {
+  max-width: 760px;
+  font-size: clamp(54px, 8vw, 104px);
+  line-height: 0.91;
+}
+
+.hero h1 span {
+  color: var(--aqua-dark);
+}
+
+.hero-copy {
+  max-width: 590px;
+  margin: 28px 0 34px;
+  color: #4d5d73;
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid rgba(22, 163, 168, 0.24);
+  border-radius: 8px;
+  color: #28515c;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 10px 22px rgba(20, 33, 61, 0.07);
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.hero-tag::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--coral);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 22px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-weight: 800;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  color: white;
+  background: linear-gradient(135deg, var(--aqua), var(--leaf));
+  box-shadow: 0 16px 30px rgba(22, 163, 168, 0.24);
+}
+
+.btn-secondary {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.76);
+}
+
+.hero-media {
+  position: relative;
+  min-height: 620px;
+}
+
+.hero-media::before,
+.hero-media::after {
+  content: "";
+  position: absolute;
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.hero-media::before {
+  top: 34px;
+  left: 18px;
+  width: 74%;
+  height: 78%;
+  border: 2px solid rgba(22, 163, 168, 0.32);
+  transform: rotate(-3deg);
+}
+
+.hero-media::after {
+  right: -18px;
+  top: 98px;
+  width: 118px;
+  height: 118px;
+  background:
+    linear-gradient(90deg, rgba(20, 33, 61, 0.15) 1px, transparent 1px),
+    linear-gradient(rgba(20, 33, 61, 0.15) 1px, transparent 1px),
+    var(--sun);
+  background-size: 18px 18px, 18px 18px, auto;
+  box-shadow: var(--shadow);
+}
+
+.hero-card {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 8px solid white;
+  box-shadow: var(--shadow);
+}
+
+.hero-card.large {
+  inset: 0 0 76px 52px;
+  transform: rotate(1.5deg);
+}
+
+.hero-card.small {
+  left: 0;
+  bottom: 0;
+  width: 52%;
+  height: 250px;
+  transform: rotate(-2deg);
+}
+
+.hero-badge {
+  position: absolute;
+  right: 24px;
+  bottom: 28px;
+  width: 172px;
+  padding: 18px;
+  border-radius: 8px;
+  background: var(--sun);
+  box-shadow: var(--shadow);
+}
+
+.hero-badge strong {
+  display: block;
+  font-size: 38px;
+  line-height: 1;
+}
+
+.hero-badge span {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.quick-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 42px;
+}
+
+.quick-stat {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.quick-stat strong {
+  display: block;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.quick-stat span {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.portfolio {
+  background: white;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.filter-btn {
+  min-height: 42px;
+  padding: 0 15px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+  background: white;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  color: white;
+  border-color: var(--aqua);
+  background: var(--aqua);
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.work-card {
+  min-height: 288px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--soft);
+  box-shadow: 0 12px 30px rgba(20, 33, 61, 0.08);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-5px);
+}
+
+.work-card.hidden {
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.work-card:nth-child(1),
+.work-card:nth-child(7) {
+  grid-column: span 2;
+}
+
+.work-card:nth-child(1),
+.work-card:nth-child(4),
+.work-card:nth-child(7) {
+  min-height: 364px;
+}
+
+.work-card a {
+  display: block;
+  height: 100%;
+}
+
+.work-info {
+  position: absolute;
+  inset: auto 12px 12px;
+  padding: 14px;
+  border-radius: 8px;
+  color: white;
+  background: rgba(20, 33, 61, 0.84);
+  backdrop-filter: blur(14px);
+}
+
+.work-info h3 {
+  margin-bottom: 5px;
   font-size: 17px;
-  color: var(--c-black);
+}
+
+.work-info p {
+  color: rgba(255, 255, 255, 0.74);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.about {
+  background: linear-gradient(180deg, #f6fbfb, #fffaf1);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 0.9fr);
+  gap: 54px;
+  align-items: center;
+}
+
+.about-photo {
+  min-height: 560px;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.about-copy {
+  display: grid;
+  gap: 18px;
+}
+
+.about-copy p {
+  color: #4d5d73;
+  font-size: 16px;
+  line-height: 1.78;
+}
+
+.about-copy p:first-of-type {
+  color: var(--ink);
+  font-size: 18px;
 }
 
 .materials-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 0;
-  margin: 36px 0;
-  border-top: 0.5px solid var(--c-silver);
-  border-bottom: 0.5px solid var(--c-silver);
-  padding: 20px 0;
+  gap: 10px;
+  margin: 16px 0 6px;
 }
+
 .material-item {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 1.5px;
+  padding: 10px 13px;
+  border-radius: 8px;
+  color: #28515c;
+  background: #e7f6f4;
+  font-size: 12px;
+  font-weight: 800;
   text-transform: uppercase;
-  color: var(--c-gray);
-  margin-right: 24px;
-  margin-bottom: 8px;
-}
-.material-item::before {
-  content: '';
-  display: block;
-  width: 16px;
-  height: 0.5px;
-  background: var(--c-accent);
 }
 
-.stats-row {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 0;
-  border-top: 0.5px solid var(--c-silver);
-  padding-top: 40px;
-}
-.stat-item {
-  padding-right: 30px;
-  border-right: 0.5px solid var(--c-silver);
-}
-.stat-item:last-child { border-right: none; padding-right: 0; padding-left: 30px; }
-.stat-item:nth-child(2) { padding-left: 30px; }
-
-.stat-num {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 48px;
-  font-weight: 600;
-  color: var(--c-black);
-  line-height: 1;
-}
-.stat-label {
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--c-gray);
-  margin-top: 8px;
+.process {
+  color: white;
+  background:
+    linear-gradient(135deg, rgba(22, 163, 168, 0.2), transparent 42%),
+    var(--ink);
 }
 
-/* ─── PROCESO ─── */
-#proceso { background: var(--c-black); }
-#proceso .eyebrow { color: var(--c-silver); }
-#proceso h2 { color: var(--c-white); }
-#proceso .section-header p {
-  color: rgba(255,255,255,0.5);
-  font-size: 15px;
-  line-height: 1.7;
-  margin-top: 16px;
-  max-width: 500px;
+.process .eyebrow,
+.process .lead {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.process .eyebrow::before {
+  background: var(--sun);
 }
 
 .process-grid {
   display: grid;
-  grid-template-columns: repeat(4,1fr);
-  gap: 2px;
-  margin-top: 64px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
 }
+
 .process-step {
-  padding: 40px 32px;
-  border: 0.5px solid rgba(184,184,184,0.15);
-  position: relative;
-  transition: border-color 0.45s;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.07);
 }
-.process-step:hover { border-color: var(--c-accent); }
 
 .step-img {
-  height: 160px;
+  height: 150px;
   overflow: hidden;
-  margin-bottom: 32px;
-  opacity: 0.6;
-  transition: opacity 0.45s;
+  border-radius: 8px;
+  margin-bottom: 22px;
 }
-.process-step:hover .step-img { opacity: 1; }
 
 .step-num {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 60px;
-  font-weight: 300;
-  color: rgba(184,184,184,0.15);
-  line-height: 1;
-  margin-bottom: 20px;
-}
-.step-title {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 22px;
-  font-weight: 600;
-  color: var(--c-white);
-  margin-bottom: 16px;
-}
-.step-desc {
-  font-size: 13px;
-  line-height: 1.8;
-  color: rgba(255,255,255,0.45);
-}
-
-/* ─── CONTACTO ─── */
-#contacto { background: var(--c-surface); }
-
-.contact-wrap {
-  max-width: 680px;
-  margin: 0 auto;
-}
-.contact-sub {
-  font-size: 15px;
-  color: var(--c-gray);
-  margin-top: -30px;
-  margin-bottom: 48px;
-}
-
-.form-group {
-  margin-bottom: 28px;
-}
-.form-group label {
-  display: block;
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  color: var(--c-gray);
-  margin-bottom: 8px;
-}
-.form-group input,
-.form-group select,
-.form-group textarea {
-  width: 100%;
-  background: transparent;
-  border: none;
-  border-bottom: 0.5px solid var(--c-silver);
-  padding: 10px 0;
-  font-family: 'Inter', sans-serif;
-  font-size: 15px;
-  color: var(--c-black);
-  outline: none;
-  cursor: crosshair;
-  transition: border-color 0.3s;
-  -webkit-appearance: none;
-  appearance: none;
-  border-radius: 0;
-}
-.form-group select {
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23B8B8B8'/%3E%3C/svg%3E") no-repeat right center;
-}
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus { border-bottom-color: var(--c-accent); }
-.form-group textarea { resize: vertical; min-height: 120px; }
-
-.btn-submit {
-  width: 100%;
-  padding: 18px;
-  background: var(--c-accent);
-  color: var(--c-black);
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  border: none;
-  cursor: crosshair;
-  transition: background 0.3s;
-  margin-top: 16px;
-}
-.btn-submit:hover { background: var(--c-accent-d); }
-
-.form-success {
-  display: none;
-  text-align: center;
-  padding: 40px;
-  border: 0.5px solid var(--c-accent);
-}
-.form-success p {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 22px;
-  color: var(--c-black);
-}
-
-.contact-info-row {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 0;
-  margin-top: 64px;
-  padding-top: 48px;
-  border-top: 0.5px solid var(--c-silver);
-  text-align: center;
-}
-.contact-info-item {
-  padding: 0 20px;
-  border-right: 0.5px solid var(--c-silver);
-}
-.contact-info-item:last-child { border-right: none; }
-.info-label {
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--c-silver);
-  margin-bottom: 8px;
-}
-.info-val {
-  font-size: 14px;
-  color: var(--c-black);
-}
-
-/* ─── FOOTER ─── */
-#footer {
-  background: var(--c-black);
-  padding: 60px 60px 40px;
-}
-.footer-top {
-  display: flex;
-  align-items: center;
-  gap: 40px;
-  padding-bottom: 48px;
-  border-bottom: 0.5px solid rgba(184,184,184,0.2);
-  margin-bottom: 48px;
-}
-.footer-brand {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 42px;
-  font-weight: 600;
-  color: var(--c-white);
-  letter-spacing: 2px;
-}
-.footer-line {
-  flex: 1;
-  height: 0.5px;
-  background: rgba(184,184,184,0.2);
-}
-.footer-year {
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 2px;
-  color: var(--c-silver);
-}
-.footer-mid {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 48px;
-}
-.footer-tagline {
-  font-size: 13px;
-  color: rgba(255,255,255,0.4);
-  letter-spacing: 1px;
-}
-.social-links {
-  display: flex;
-  gap: 28px;
-  align-items: center;
-}
-.social-links a {
-  display: block;
-  opacity: 0.5;
-  transition: opacity 0.3s;
-}
-.social-links a:hover { opacity: 1; }
-.footer-bottom {
-  font-size: 11px;
-  color: rgba(255,255,255,0.2);
-  letter-spacing: 1px;
-  text-align: center;
-}
-
-/* ─── WA FLOAT ─── */
-.wa-float {
-  position: fixed;
-  bottom: 28px;
-  right: 28px;
-  width: 52px;
-  height: 52px;
-  background: #25D366;
-  border-radius: 50%;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  z-index: 999;
-  cursor: crosshair;
-  box-shadow: 0 4px 20px rgba(37,211,102,0.35);
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-.wa-float:hover {
-  transform: scale(1.08);
-  box-shadow: 0 6px 28px rgba(37,211,102,0.5);
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--sun);
+  font-weight: 800;
 }
 
-@media (max-width: 900px) {
-  .section { padding: 80px 24px; }
-  #navbar { padding: 0 24px; }
-  .hero-content { padding: 0 24px; }
-  .nav-links { display: none; }
-  .about-grid { grid-template-columns: 1fr; }
-  .about-img-wrap { height: 320px; }
-  .process-grid { grid-template-columns: 1fr 1fr; }
-  .portfolio-grid { grid-template-columns: 1fr 1fr; }
-  .p-item:nth-child(1),
-  .p-item:nth-child(7) { grid-column: span 2; }
-  .footer-mid { flex-direction: column; gap: 24px; text-align: center; }
-  #footer { padding: 48px 24px 32px; }
-  .stats-row { grid-template-columns: 1fr; }
-  .stat-item, .stat-item:last-child, .stat-item:nth-child(2) {
-    border-right: none; padding: 0 0 24px; border-bottom: 0.5px solid var(--c-silver);
+.process-step h3 {
+  margin: 18px 0 10px;
+  font-size: 20px;
+}
+
+.process-step p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.contact {
+  background: white;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.65fr) minmax(0, 1fr);
+  gap: 46px;
+  align-items: start;
+}
+
+.contact-panel {
+  position: sticky;
+  top: 110px;
+  padding: 28px;
+  border-radius: 8px;
+  background: var(--paper);
+  box-shadow: 0 16px 36px rgba(20, 33, 61, 0.08);
+}
+
+.contact-list {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.contact-item {
+  padding: 16px;
+  border-radius: 8px;
+  background: white;
+}
+
+.contact-item span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.contact-item strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 16px;
+}
+
+form {
+  display: grid;
+  gap: 18px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 16px 36px rgba(20, 33, 61, 0.08);
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #344054;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 50px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: var(--ink);
+  background: #fbfdff;
+  font: inherit;
+  outline: none;
+}
+
+textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--aqua);
+  box-shadow: 0 0 0 4px rgba(22, 163, 168, 0.12);
+}
+
+.submit-btn {
+  min-height: 54px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  background: var(--coral);
+  font: inherit;
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  background: #e55d4e;
+}
+
+.success {
+  display: none;
+  padding: 24px;
+  border-radius: 8px;
+  color: var(--aqua-dark);
+  background: #e7f6f4;
+  font-weight: 800;
+  text-align: center;
+}
+
+.footer {
+  padding: 44px 28px;
+  color: rgba(255, 255, 255, 0.74);
+  background: #101828;
+}
+
+.footer-inner {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.footer-brand {
+  color: white;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+
+.social-links a {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.wa-float {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 19;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 8px;
+  background: #25d366;
+  box-shadow: 0 18px 34px rgba(37, 211, 102, 0.32);
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 980px) {
+  .nav {
+    inset: 10px 10px auto;
+    padding-left: 14px;
   }
-  .contact-info-row { grid-template-columns: 1fr; gap: 24px; }
-  .contact-info-item { border-right: none; }
-  .filter-bar { flex-wrap: wrap; gap: 16px; }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero-inner,
+  .section-heading,
+  .about-grid,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-media {
+    min-height: 500px;
+  }
+
+  .portfolio-grid,
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 620px) {
+  .section {
+    padding: 76px 18px;
+  }
+
+  .hero {
+    padding: 112px 18px 60px;
+  }
+
+  .hero-inner {
+    gap: 36px;
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 15vw, 64px);
+  }
+
+  .hero-copy {
+    font-size: 16px;
+  }
+
+  .hero-media {
+    min-height: 390px;
+  }
+
+  .hero-card.large {
+    inset: 0 0 72px 28px;
+  }
+
+  .hero-card.small {
+    width: 62%;
+    height: 180px;
+  }
+
+  .hero-badge {
+    right: 8px;
+    width: 142px;
+  }
+
+  .quick-stats,
+  .portfolio-grid,
+  .process-grid,
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .work-card,
+  .work-card:nth-child(1),
+  .work-card:nth-child(7) {
+    grid-column: auto;
+    min-height: 300px;
+  }
+
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .quote-link {
+    display: none;
+  }
 }
 </style>
 </head>
 <body>
+<div class="page-shell">
+  <nav class="nav">
+    <a class="brand" href="#inicio" aria-label="AR Maquetas">
+      <span class="brand-mark">AR</span>
+      <span>AR Maquetas <small>Guadalajara, MX</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#portafolio">Portafolio</a></li>
+      <li><a href="#acerca">Acerca</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="quote-link" href="#contacto">Cotizar</a>
+  </nav>
 
-<!-- NAVBAR -->
-<nav id="navbar">
-  <a href="#inicio" class="nav-logo">
-    <span class="ar">AR</span>
-    <span class="maquetas">Maquetas</span>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow fade-up">Maquetas Arquitectonicas</span>
+          <h1 class="fade-up" style="transition-delay:0.08s">Precision a escala, con una mirada <span>mas viva.</span></h1>
+          <p class="hero-copy fade-up" style="transition-delay:0.16s">Arturo Rodriguez materializa proyectos arquitectonicos y de desarrollo inmobiliario con tecnica artesanal, detalle milimetrico y presentaciones listas para convencer.</p>
+          <div class="hero-actions fade-up" style="transition-delay:0.24s">
+            <a class="btn btn-primary" href="#portafolio">Ver portafolio</a>
+            <a class="btn btn-secondary" href="#contacto">Solicitar cotizacion</a>
+          </div>
+          <div class="hero-tags fade-up" style="transition-delay:0.28s">
+            <span class="hero-tag">Corte laser</span>
+            <span class="hero-tag">Acabados a mano</span>
+            <span class="hero-tag">Iluminacion LED</span>
+          </div>
+          <div class="quick-stats fade-up" style="transition-delay:0.32s">
+            <div class="quick-stat"><strong>12+</strong><span>Anos de experiencia</span></div>
+            <div class="quick-stat"><strong>300+</strong><span>Maquetas entregadas</span></div>
+            <div class="quick-stat"><strong>1:25</strong><span>a 1:1000</span></div>
+          </div>
+        </div>
+
+        <div class="hero-media fade-up" style="transition-delay:0.18s">
+          <div class="hero-card large">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=85" alt="Maqueta arquitectonica con luz natural">
+          </div>
+          <div class="hero-card small">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80" alt="Detalle de trabajo artesanal en maqueta">
+          </div>
+          <div class="hero-badge">
+            <strong>24h</strong>
+            <span>Respuesta para cotizacion</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="portafolio">
+      <div class="section-inner">
+        <div class="section-heading fade-up">
+          <div>
+            <span class="eyebrow">Obra Reciente</span>
+            <h2>Portafolio</h2>
+          </div>
+          <p class="lead">Residencial, comercial, corporativo e institucional: piezas fisicas para comunicar escala, volumen y caracter del proyecto.</p>
+        </div>
+
+        <div class="filter-bar fade-up">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="residencial">Residencial</button>
+          <button class="filter-btn" data-filter="comercial">Comercial</button>
+          <button class="filter-btn" data-filter="corporativo">Corporativo</button>
+          <button class="filter-btn" data-filter="institucional">Institucional</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <figure class="work-card" data-category="residencial">
+            <a href="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Torre Residencial - Escala 1:100">
+              <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&q=80" alt="Torre Residencial">
+              <figcaption class="work-info"><h3>Torre Residencial</h3><p>Escala 1:100</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="residencial">
+            <a href="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Conjunto Habitacional - Escala 1:200">
+              <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800&q=80" alt="Conjunto Habitacional">
+              <figcaption class="work-info"><h3>Conjunto Habitacional</h3><p>Escala 1:200</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="comercial">
+            <a href="https://images.unsplash.com/photo-1574691250077-03a929faece5?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Centro Comercial - Escala 1:150">
+              <img src="https://images.unsplash.com/photo-1574691250077-03a929faece5?w=800&q=80" alt="Centro Comercial">
+              <figcaption class="work-info"><h3>Centro Comercial</h3><p>Escala 1:150</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="corporativo">
+            <a href="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Edificio Corporativo - Escala 1:75">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Edificio Corporativo">
+              <figcaption class="work-info"><h3>Edificio Corporativo</h3><p>Escala 1:75</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="comercial">
+            <a href="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Desarrollo Mixto - Escala 1:200">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Desarrollo Mixto">
+              <figcaption class="work-info"><h3>Desarrollo Mixto</h3><p>Escala 1:200</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="residencial">
+            <a href="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Villa Privada - Escala 1:50">
+              <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" alt="Villa Privada">
+              <figcaption class="work-info"><h3>Villa Privada</h3><p>Escala 1:50</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="institucional">
+            <a href="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Hospital Regional - Escala 1:300">
+              <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80" alt="Hospital Regional">
+              <figcaption class="work-info"><h3>Hospital Regional</h3><p>Escala 1:300</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="institucional">
+            <a href="https://images.unsplash.com/photo-1536895058696-a69b1c7ba34f?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Museo de Arte - Escala 1:100">
+              <img src="https://images.unsplash.com/photo-1536895058696-a69b1c7ba34f?w=800&q=80" alt="Museo de Arte">
+              <figcaption class="work-info"><h3>Museo de Arte</h3><p>Escala 1:100</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="institucional">
+            <a href="https://images.unsplash.com/photo-1524813686514-a57563d77965?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Complejo Deportivo - Escala 1:200">
+              <img src="https://images.unsplash.com/photo-1524813686514-a57563d77965?w=800&q=80" alt="Complejo Deportivo">
+              <figcaption class="work-info"><h3>Complejo Deportivo</h3><p>Escala 1:200</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="comercial">
+            <a href="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Hotel Boutique - Escala 1:75">
+              <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=800&q=80" alt="Hotel Boutique">
+              <figcaption class="work-info"><h3>Hotel Boutique</h3><p>Escala 1:75</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="residencial">
+            <a href="https://images.unsplash.com/photo-1448630360428-65456885c650?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Fraccionamiento - Escala 1:500">
+              <img src="https://images.unsplash.com/photo-1448630360428-65456885c650?w=800&q=80" alt="Fraccionamiento">
+              <figcaption class="work-info"><h3>Fraccionamiento</h3><p>Escala 1:500</p></figcaption>
+            </a>
+          </figure>
+          <figure class="work-card" data-category="corporativo">
+            <a href="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=1000&q=80" class="glightbox" data-gallery="portfolio" data-description="Oficinas Corporativas - Escala 1:100">
+              <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" alt="Oficinas Corporativas">
+              <figcaption class="work-info"><h3>Oficinas Corporativas</h3><p>Escala 1:100</p></figcaption>
+            </a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="acerca">
+      <div class="section-inner about-grid">
+        <div class="about-photo fade-up">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80" alt="Arturo Rodriguez trabajando en maqueta">
+        </div>
+        <div class="about-copy fade-up" style="transition-delay:0.12s">
+          <span class="eyebrow">El Maquetista</span>
+          <h2>Artesania tecnica al servicio de la arquitectura.</h2>
+          <p>Arturo Rodriguez lleva mas de 12 anos transformando planos y renders en maquetas fisicas de precision para despachos, desarrolladoras inmobiliarias e instituciones educativas en Mexico.</p>
+          <p>Cada pieza se fabrica de manera artesanal, combinando madera, acrilico, carton de archivo, resina y herramientas de corte de precision con acabados a mano.</p>
+          <p>El resultado: maquetas que comunican escala, volumetria y caracter con exactitud, listas para presentaciones comerciales, concursos y revisiones tecnicas.</p>
+          <div class="materials-list">
+            <span class="material-item">Madera MDF</span>
+            <span class="material-item">Acrilico</span>
+            <span class="material-item">Carton de archivo</span>
+            <span class="material-item">Resina</span>
+            <span class="material-item">Foam board</span>
+            <span class="material-item">Impresion 3D</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="proceso">
+      <div class="section-inner">
+        <div class="section-heading fade-up">
+          <div>
+            <span class="eyebrow">Como Trabajamos</span>
+            <h2>Del plano a la maqueta.</h2>
+          </div>
+          <p class="lead">Un proceso claro y colaborativo para garantizar que cada maqueta refleje fielmente tu proyecto.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step fade-up">
+            <div class="step-img"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=80" alt="Taller"></div>
+            <span class="step-num">01</span>
+            <h3>Briefing y materiales</h3>
+            <p>Recibimos planos, renders o bocetos. Definimos escala, materiales, nivel de detalle y plazo de entrega. Cotizacion en 24 horas.</p>
+          </div>
+          <div class="process-step fade-up" style="transition-delay:0.08s">
+            <div class="step-img"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80" alt="Herramientas"></div>
+            <span class="step-num">02</span>
+            <h3>Diseno y corte</h3>
+            <p>Preparamos archivos tecnicos y cortamos cada pieza con precision milimetrica usando corte laser y herramientas manuales.</p>
+          </div>
+          <div class="process-step fade-up" style="transition-delay:0.16s">
+            <div class="step-img"><img src="https://images.unsplash.com/photo-1572021335469-31706a17aaef?w=600&q=80" alt="Ensamble"></div>
+            <span class="step-num">03</span>
+            <h3>Ensamble y acabados</h3>
+            <p>Ensamblamos componente a componente, aplicando acabados, texturas, vegetacion, iluminacion LED y detalles a escala.</p>
+          </div>
+          <div class="process-step fade-up" style="transition-delay:0.24s">
+            <div class="step-img"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=600&q=80" alt="Entrega y presentacion"></div>
+            <span class="step-num">04</span>
+            <h3>Entrega y presentacion</h3>
+            <p>Entregamos en caja de proteccion con fondo desmontable. Incluimos sesion fotografica profesional de la maqueta terminada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="section-inner contact-layout">
+        <aside class="contact-panel fade-up">
+          <span class="eyebrow">Empecemos</span>
+          <h2>Cuentame sobre tu proyecto.</h2>
+          <p class="lead" style="margin-top:18px">Respondo cada solicitud en menos de 24 horas.</p>
+          <div class="contact-list">
+            <div class="contact-item"><span>Telefono</span><strong>(33) 456-7890</strong></div>
+            <div class="contact-item"><span>Email</span><strong>contacto@armaquetas.mx</strong></div>
+            <div class="contact-item"><span>Ubicacion</span><strong>Guadalajara, Jalisco</strong></div>
+          </div>
+        </aside>
+
+        <div class="fade-up" style="transition-delay:0.12s">
+          <form id="contact-form" novalidate>
+            <div class="field-grid">
+              <div>
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" required>
+              </div>
+              <div>
+                <label for="empresa">Empresa o despacho</label>
+                <input type="text" id="empresa" name="empresa">
+              </div>
+            </div>
+            <div class="field-grid">
+              <div>
+                <label for="telefono">Telefono *</label>
+                <input type="tel" id="telefono" name="telefono" required>
+              </div>
+              <div>
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+            </div>
+            <div class="field-grid">
+              <div>
+                <label for="tipo">Tipo de proyecto</label>
+                <select id="tipo" name="tipo">
+                  <option value="">Seleccionar...</option>
+                  <option>Residencial unifamiliar</option>
+                  <option>Conjunto habitacional</option>
+                  <option>Edificio corporativo</option>
+                  <option>Centro comercial</option>
+                  <option>Institucional / Educativo</option>
+                  <option>Desarrollo mixto</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div>
+                <label for="escala">Escala deseada</label>
+                <select id="escala" name="escala">
+                  <option value="">Seleccionar...</option>
+                  <option>No lo se aun</option>
+                  <option>1:25</option>
+                  <option>1:50</option>
+                  <option>1:75</option>
+                  <option>1:100</option>
+                  <option>1:150</option>
+                  <option>1:200</option>
+                  <option>1:500+</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="fecha">Fecha estimada de entrega</label>
+              <input type="date" id="fecha" name="fecha">
+            </div>
+            <div>
+              <label for="descripcion">Descripcion del proyecto</label>
+              <textarea id="descripcion" name="descripcion" rows="5" placeholder="Cuentame sobre tu proyecto: dimensiones, materiales preferidos, nivel de detalle esperado..."></textarea>
+            </div>
+            <button class="submit-btn" type="submit">Enviar solicitud</button>
+          </form>
+          <div class="success" id="form-success">Recibido. Te contactare en menos de 24 horas, Arturo.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">AR MAQUETAS</div>
+        <p>Maquetas arquitectonicas profesionales - Guadalajara, Jalisco</p>
+        <p>2025 Arturo Rodriguez - Todos los derechos reservados.</p>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Behance">Be</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/523345678901?text=Hola%20Arturo%2C%20me%20interesa%20una%20maqueta." target="_blank" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 32 32" fill="white" aria-hidden="true">
+      <path d="M16 3C9.373 3 4 8.373 4 15c0 2.385.633 4.623 1.783 6.547L4 29l7.685-1.73A12.94 12.94 0 0016 28c6.627 0 12-5.373 12-12S22.627 3 16 3zm0 2c5.522 0 10 4.478 10 10s-4.478 10-10 10c-1.832 0-3.55-.494-5.025-1.357L10.5 23.5l-.5-.094L6.5 24.5l1.07-3.77-.16-.28A9.944 9.944 0 016 15c0-5.522 4.478-10 10-10zm-3.5 5.5c-.25 0-.65.1-.95.45-.3.35-1.15 1.1-1.15 2.65s1.18 3.07 1.34 3.28c.16.21 2.3 3.66 5.68 4.99 3.38 1.33 3.38.89 3.99.83.61-.06 1.95-.79 2.23-1.56.28-.76.28-1.42.2-1.56-.08-.13-.3-.21-.63-.37-.33-.15-1.97-.97-2.27-1.08-.3-.11-.52-.16-.74.16-.22.32-.86 1.08-1.05 1.3-.19.22-.38.24-.71.08-.33-.16-1.4-.52-2.66-1.65-1-.86-1.66-1.93-1.86-2.25-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.16-.19.22-.33.33-.55.11-.22.05-.41-.03-.57-.08-.16-.74-1.79-1.02-2.45-.27-.64-.55-.55-.74-.56L12.5 8.5z"/>
+    </svg>
   </a>
-  <ul class="nav-links">
-    <li><a href="#inicio">Inicio</a></li>
-    <li><a href="#portafolio">Portafolio</a></li>
-    <li><a href="#acerca">Acerca</a></li>
-    <li><a href="#proceso">Proceso</a></li>
-    <li><a href="#contacto">Contacto</a></li>
-  </ul>
-</nav>
-
-<!-- HERO -->
-<section id="inicio">
-  <div id="hero" style="position:relative;height:100vh;min-height:700px;background:var(--c-black);display:flex;align-items:center;overflow:hidden;">
-    <div id="hero-bg"></div>
-    <div class="hero-content">
-      <p class="hero-eyebrow fade-up">Maquetas Arquitectónicas · Guadalajara, MX</p>
-      <h1 class="hero-h1 fade-up" style="transition-delay:0.1s">
-        <span class="line1">Precisión</span>
-        <span class="line2">a escala.</span>
-      </h1>
-      <p class="hero-p fade-up" style="transition-delay:0.2s">
-        Cada maqueta es una obra en sí misma. Arturo Rodríguez materializa proyectos arquitectónicos y de desarrollo inmobiliario con técnica artesanal y detalle milimétrico.
-      </p>
-      <a href="#portafolio" class="btn-outline fade-up" style="transition-delay:0.3s">Ver portafolio →</a>
-    </div>
-    <div class="hero-scroll">
-      <div class="scroll-line"></div>
-      <span class="scroll-label">Scroll</span>
-    </div>
-  </div>
-</section>
-
-<!-- PORTAFOLIO -->
-<section id="portafolio" class="section">
-  <div class="section-inner">
-    <div class="section-header fade-up">
-      <span class="eyebrow light">Obra Reciente</span>
-      <h2>Portafolio</h2>
-    </div>
-
-    <div class="filter-bar fade-up">
-      <button class="filter-btn active" data-filter="all">Todos</button>
-      <button class="filter-btn" data-filter="residencial">Residencial</button>
-      <button class="filter-btn" data-filter="comercial">Comercial</button>
-      <button class="filter-btn" data-filter="corporativo">Corporativo</button>
-      <button class="filter-btn" data-filter="institucional">Institucional</button>
-    </div>
-
-    <div class="portfolio-grid">
-      <!-- 01 -->
-      <figure class="p-item" data-category="residencial"
-        data-name="Torre Residencial · Escala 1:100"
-        data-scale="1:100">
-        <a href="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Torre Residencial · Escala 1:100">
-          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&q=80" alt="Torre Residencial">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Torre Residencial</span>
-          <span class="p-scale">Escala 1:100</span>
-        </div>
-      </figure>
-      <!-- 02 -->
-      <figure class="p-item" data-category="residencial"
-        data-name="Conjunto Habitacional · Escala 1:200">
-        <a href="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Conjunto Habitacional · Escala 1:200">
-          <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800&q=80" alt="Conjunto Habitacional">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Conjunto Habitacional</span>
-          <span class="p-scale">Escala 1:200</span>
-        </div>
-      </figure>
-      <!-- 03 -->
-      <figure class="p-item" data-category="comercial">
-        <a href="https://images.unsplash.com/photo-1574691250077-03a929faece5?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Centro Comercial · Escala 1:150">
-          <img src="https://images.unsplash.com/photo-1574691250077-03a929faece5?w=800&q=80" alt="Centro Comercial">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Centro Comercial</span>
-          <span class="p-scale">Escala 1:150</span>
-        </div>
-      </figure>
-      <!-- 04 -->
-      <figure class="p-item" data-category="corporativo">
-        <a href="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Edificio Corporativo · Escala 1:75">
-          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Edificio Corporativo">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Edificio Corporativo</span>
-          <span class="p-scale">Escala 1:75</span>
-        </div>
-      </figure>
-      <!-- 05 -->
-      <figure class="p-item" data-category="comercial">
-        <a href="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Desarrollo Mixto · Escala 1:200">
-          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80" alt="Desarrollo Mixto">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Desarrollo Mixto</span>
-          <span class="p-scale">Escala 1:200</span>
-        </div>
-      </figure>
-      <!-- 06 -->
-      <figure class="p-item" data-category="residencial">
-        <a href="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Villa Privada · Escala 1:50">
-          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" alt="Villa Privada">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Villa Privada</span>
-          <span class="p-scale">Escala 1:50</span>
-        </div>
-      </figure>
-      <!-- 07 -->
-      <figure class="p-item" data-category="institucional" style="grid-column:span 2">
-        <a href="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Hospital Regional · Escala 1:300">
-          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80" alt="Hospital Regional">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Hospital Regional</span>
-          <span class="p-scale">Escala 1:300</span>
-        </div>
-      </figure>
-      <!-- 08 -->
-      <figure class="p-item" data-category="institucional">
-        <a href="https://images.unsplash.com/photo-1536895058696-a69b1c7ba34f?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Museo de Arte · Escala 1:100">
-          <img src="https://images.unsplash.com/photo-1536895058696-a69b1c7ba34f?w=800&q=80" alt="Museo de Arte">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Museo de Arte</span>
-          <span class="p-scale">Escala 1:100</span>
-        </div>
-      </figure>
-      <!-- 09 -->
-      <figure class="p-item" data-category="institucional">
-        <a href="https://images.unsplash.com/photo-1524813686514-a57563d77965?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Complejo Deportivo · Escala 1:200">
-          <img src="https://images.unsplash.com/photo-1524813686514-a57563d77965?w=800&q=80" alt="Complejo Deportivo">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Complejo Deportivo</span>
-          <span class="p-scale">Escala 1:200</span>
-        </div>
-      </figure>
-      <!-- 10 -->
-      <figure class="p-item" data-category="comercial">
-        <a href="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Hotel Boutique · Escala 1:75">
-          <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=800&q=80" alt="Hotel Boutique">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Hotel Boutique</span>
-          <span class="p-scale">Escala 1:75</span>
-        </div>
-      </figure>
-      <!-- 11 -->
-      <figure class="p-item" data-category="residencial">
-        <a href="https://images.unsplash.com/photo-1448630360428-65456885c650?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Fraccionamiento · Escala 1:500">
-          <img src="https://images.unsplash.com/photo-1448630360428-65456885c650?w=800&q=80" alt="Fraccionamiento">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Fraccionamiento</span>
-          <span class="p-scale">Escala 1:500</span>
-        </div>
-      </figure>
-      <!-- 12 -->
-      <figure class="p-item" data-category="corporativo">
-        <a href="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" class="glightbox" data-gallery="portfolio" data-description="Oficinas Corporativas · Escala 1:100">
-          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" alt="Oficinas Corporativas">
-        </a>
-        <div class="p-overlay">
-          <span class="p-title">Oficinas Corporativas</span>
-          <span class="p-scale">Escala 1:100</span>
-        </div>
-      </figure>
-    </div>
-
-    <div class="portfolio-cta fade-up">
-      <p>¿Tienes un proyecto en mente?</p>
-      <a href="#contacto" class="btn-solid">Solicitar cotización →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ACERCA -->
-<section id="acerca" class="section">
-  <div class="section-inner">
-    <div class="about-grid">
-      <div class="about-img-wrap fade-up">
-        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80" alt="Arturo Rodríguez trabajando en maqueta">
-      </div>
-      <div class="about-text fade-up" style="transition-delay:0.15s">
-        <span class="eyebrow light">El Maquetista</span>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,42px);font-weight:600;line-height:1.2;margin-bottom:32px;">Artesanía técnica al servicio de la arquitectura.</h2>
-        <p>Arturo Rodríguez lleva más de 12 años transformando planos y renders en maquetas físicas de precisión. Su trabajo ha acompañado proyectos de despachos de arquitectura, desarrolladoras inmobiliarias e instituciones educativas en todo México.</p>
-        <p>Cada pieza se fabrica de manera artesanal, combinando materiales nobles — madera, acrílico, cartón de archivo, resina — con herramientas de corte de precisión y acabados a mano.</p>
-        <p>El resultado: maquetas que no solo representan un proyecto, sino que comunican su escala, volumetría y carácter con exactitud.</p>
-
-        <div class="materials-list">
-          <span class="material-item">Madera MDF</span>
-          <span class="material-item">Acrílico</span>
-          <span class="material-item">Cartón de archivo</span>
-          <span class="material-item">Resina</span>
-          <span class="material-item">Foam board</span>
-          <span class="material-item">Impresión 3D</span>
-        </div>
-
-        <div class="stats-row">
-          <div class="stat-item">
-            <div class="stat-num">12+</div>
-            <div class="stat-label">Años de experiencia</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">300+</div>
-            <div class="stat-label">Maquetas entregadas</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">1:25–<br>1:1000</div>
-            <div class="stat-label">Escalas disponibles</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROCESO -->
-<section id="proceso" class="section">
-  <div class="section-inner">
-    <div class="section-header fade-up">
-      <span class="eyebrow dark">Cómo Trabajamos</span>
-      <h2 style="color:var(--c-white)">Del plano a la maqueta.</h2>
-      <p>Un proceso claro y colaborativo para garantizar que cada maqueta refleje fielmente tu proyecto.</p>
-    </div>
-
-    <div class="process-grid">
-      <div class="process-step fade-up">
-        <div class="step-img">
-          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=80" alt="Taller">
-        </div>
-        <div class="step-num">01</div>
-        <div class="step-title">Briefing y materiales</div>
-        <p class="step-desc">Recibimos planos, renders o bocetos. Definimos escala, materiales, nivel de detalle y plazo de entrega. Cotización en 24 horas.</p>
-      </div>
-      <div class="process-step fade-up" style="transition-delay:0.12s">
-        <div class="step-img">
-          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80" alt="Herramientas">
-        </div>
-        <div class="step-num">02</div>
-        <div class="step-title">Diseño y corte</div>
-        <p class="step-desc">Preparamos los archivos técnicos y cortamos cada pieza con precisión milimétrica usando corte láser y herramientas manuales.</p>
-      </div>
-      <div class="process-step fade-up" style="transition-delay:0.24s">
-        <div class="step-img">
-          <img src="https://images.unsplash.com/photo-1572021335469-31706a17aaef?w=600&q=80" alt="Ensamble">
-        </div>
-        <div class="step-num">03</div>
-        <div class="step-title">Ensamble y acabados</div>
-        <p class="step-desc">Ensamblamos componente a componente, aplicando acabados, texturas, vegetación, iluminación LED y detalles a escala.</p>
-      </div>
-      <div class="process-step fade-up" style="transition-delay:0.36s">
-        <div class="step-img" style="display:flex;align-items:center;justify-content:center;background:rgba(200,169,110,0.08);">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C8A96E" stroke-width="0.8">
-            <rect x="2" y="3" width="20" height="14" rx="0"/><path d="M8 21h8M12 17v4"/><path d="M7 8l3 3 5-5"/>
-          </svg>
-        </div>
-        <div class="step-num">04</div>
-        <div class="step-title">Entrega y presentación</div>
-        <p class="step-desc">Entregamos en caja de protección con fondo desmontable. Incluimos sesión fotográfica profesional de la maqueta terminada.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACTO -->
-<section id="contacto" class="section">
-  <div class="section-inner">
-    <div class="contact-wrap">
-      <div class="section-header fade-up">
-        <span class="eyebrow light">Empecemos</span>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(32px,3.5vw,48px);font-weight:600;margin-bottom:16px;">Cuéntame sobre tu proyecto.</h2>
-      </div>
-      <p class="contact-sub fade-up">Respondo cada solicitud en menos de 24 horas.</p>
-
-      <form id="contact-form" class="fade-up" novalidate>
-        <div class="form-group">
-          <label for="nombre">Nombre completo *</label>
-          <input type="text" id="nombre" name="nombre" required>
-        </div>
-        <div class="form-group">
-          <label for="empresa">Empresa o despacho</label>
-          <input type="text" id="empresa" name="empresa">
-        </div>
-        <div class="form-group">
-          <label for="telefono">Teléfono *</label>
-          <input type="tel" id="telefono" name="telefono" required>
-        </div>
-        <div class="form-group">
-          <label for="email">Email *</label>
-          <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-group">
-          <label for="tipo">Tipo de proyecto</label>
-          <select id="tipo" name="tipo">
-            <option value="">Seleccionar...</option>
-            <option>Residencial unifamiliar</option>
-            <option>Conjunto habitacional</option>
-            <option>Edificio corporativo</option>
-            <option>Centro comercial</option>
-            <option>Institucional / Educativo</option>
-            <option>Desarrollo mixto</option>
-            <option>Otro</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="escala">Escala deseada</label>
-          <select id="escala" name="escala">
-            <option value="">Seleccionar...</option>
-            <option>No lo sé aún</option>
-            <option>1:25</option>
-            <option>1:50</option>
-            <option>1:75</option>
-            <option>1:100</option>
-            <option>1:150</option>
-            <option>1:200</option>
-            <option>1:500+</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="fecha">Fecha estimada de entrega</label>
-          <input type="date" id="fecha" name="fecha">
-        </div>
-        <div class="form-group">
-          <label for="descripcion">Descripción del proyecto</label>
-          <textarea id="descripcion" name="descripcion" rows="5" placeholder="Cuéntame sobre tu proyecto: dimensiones, materiales preferidos, nivel de detalle esperado..."></textarea>
-        </div>
-        <button type="submit" class="btn-submit">Enviar solicitud →</button>
-      </form>
-
-      <div class="form-success" id="form-success">
-        <p>Recibido. Te contactaré en menos de 24 horas, Arturo.</p>
-      </div>
-
-      <div class="contact-info-row fade-up">
-        <div class="contact-info-item">
-          <div class="info-label">Teléfono</div>
-          <div class="info-val">(33) 456-7890</div>
-        </div>
-        <div class="contact-info-item">
-          <div class="info-label">Email</div>
-          <div class="info-val">contacto@armaquetas.mx</div>
-        </div>
-        <div class="contact-info-item">
-          <div class="info-label">Ubicación</div>
-          <div class="info-val">Guadalajara, Jalisco</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer id="footer">
-  <div class="footer-top">
-    <span class="footer-brand">AR MAQUETAS</span>
-    <div class="footer-line"></div>
-    <span class="footer-year">2025</span>
-  </div>
-  <div class="footer-mid">
-    <p class="footer-tagline">Maquetas arquitectónicas profesionales · Guadalajara, Jalisco</p>
-    <div class="social-links">
-      <!-- Instagram -->
-      <a href="#" aria-label="Instagram">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.2">
-          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-          <circle cx="12" cy="12" r="4.5"/>
-          <circle cx="17.5" cy="6.5" r="0.5" fill="white"/>
-        </svg>
-      </a>
-      <!-- Behance -->
-      <a href="#" aria-label="Behance">
-        <svg width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="white" stroke-width="1.2">
-          <path d="M1 1h7.5c2.5 0 4 1.2 4 3.2 0 1.4-.7 2.4-1.8 2.9 1.6.4 2.6 1.6 2.6 3.2 0 2.5-1.8 3.7-4.5 3.7H1z"/>
-          <path d="M1 7h6.5M14 3.5h7M14 8.5c0-2.8 1.8-4.5 4.5-4.5 2.5 0 4 1.5 4 4.5v.5H14.2c.2 2 1.4 3 3.3 3 1.2 0 2.2-.5 2.7-1.5"/>
-        </svg>
-      </a>
-      <!-- LinkedIn -->
-      <a href="#" aria-label="LinkedIn">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.2">
-          <rect x="2" y="2" width="20" height="20" rx="3"/>
-          <path d="M7 10v7M7 7v.01M12 17v-4c0-1.5.8-3 3-3s3 1.5 3 3v4M12 10v7"/>
-        </svg>
-      </a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    © 2025 Arturo Rodríguez · AR Maquetas · Todos los derechos reservados.
-  </div>
-</footer>
-
-<!-- WhatsApp Float -->
-<a class="wa-float" href="https://wa.me/523345678901?text=Hola%20Arturo%2C%20me%20interesa%20una%20maqueta." target="_blank" aria-label="WhatsApp">
-  <svg width="26" height="26" viewBox="0 0 32 32" fill="white">
-    <path d="M16 3C9.373 3 4 8.373 4 15c0 2.385.633 4.623 1.783 6.547L4 29l7.685-1.73A12.94 12.94 0 0016 28c6.627 0 12-5.373 12-12S22.627 3 16 3zm0 2c5.522 0 10 4.478 10 10s-4.478 10-10 10c-1.832 0-3.55-.494-5.025-1.357L10.5 23.5l-.5-.094L6.5 24.5l1.07-3.77-.16-.28A9.944 9.944 0 016 15c0-5.522 4.478-10 10-10zm-3.5 5.5c-.25 0-.65.1-.95.45-.3.35-1.15 1.1-1.15 2.65s1.18 3.07 1.34 3.28c.16.21 2.3 3.66 5.68 4.99 3.38 1.33 3.38.89 3.99.83.61-.06 1.95-.79 2.23-1.56.28-.76.28-1.42.2-1.56-.08-.13-.3-.21-.63-.37-.33-.15-1.97-.97-2.27-1.08-.3-.11-.52-.16-.74.16-.22.32-.86 1.08-1.05 1.3-.19.22-.38.24-.71.08-.33-.16-1.4-.52-2.66-1.65-1-.86-1.66-1.93-1.86-2.25-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.16-.19.22-.33.33-.55.11-.22.05-.41-.03-.57-.08-.16-.74-1.79-1.02-2.45-.27-.64-.55-.55-.74-.56L12.5 8.5z"/>
-  </svg>
-</a>
+</div>
 
 <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
 <script>
-// ─── NAVBAR SCROLL
-const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 60) navbar.classList.add('scrolled');
-  else navbar.classList.remove('scrolled');
-}, { passive: true });
+const filterButtons = document.querySelectorAll(".filter-btn");
+const workCards = document.querySelectorAll(".work-card");
 
-// ─── HERO PARALLAX
-const heroBg = document.getElementById('hero-bg');
-window.addEventListener('scroll', () => {
-  if (heroBg) heroBg.style.transform = `translateY(${window.scrollY * 0.25}px)`;
-}, { passive: true });
-
-// ─── PORTFOLIO FILTER
-const filterBtns = document.querySelectorAll('.filter-btn');
-const pItems = document.querySelectorAll('.p-item');
-
-filterBtns.forEach(btn => {
-  btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    const filter = btn.dataset.filter;
-    pItems.forEach(item => {
-      if (filter === 'all' || item.dataset.category === filter) {
-        item.classList.remove('hidden');
-      } else {
-        item.classList.add('hidden');
-      }
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    filterButtons.forEach((item) => item.classList.remove("active"));
+    button.classList.add("active");
+    const filter = button.dataset.filter;
+    workCards.forEach((card) => {
+      card.classList.toggle("hidden", filter !== "all" && card.dataset.category !== filter);
     });
   });
 });
 
-// ─── GLIGHTBOX
-const lightbox = GLightbox({
-  selector: '.glightbox',
+GLightbox({
+  selector: ".glightbox",
   touchNavigation: true,
   loop: true,
   autoplayVideos: false
 });
 
-// ─── INTERSECTION OBSERVER
-const fadeEls = document.querySelectorAll('.fade-up');
-const io = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
+const fadeItems = document.querySelectorAll(".fade-up");
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
     if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      io.unobserve(entry.target);
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
     }
   });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+}, { threshold: 0.12, rootMargin: "0px 0px -30px 0px" });
 
-fadeEls.forEach(el => io.observe(el));
+fadeItems.forEach((item) => observer.observe(item));
+setTimeout(() => document.querySelectorAll(".hero .fade-up").forEach((item) => item.classList.add("visible")), 100);
 
-// Make hero elements visible on load
-setTimeout(() => {
-  document.querySelectorAll('#inicio .fade-up').forEach(el => el.classList.add('visible'));
-}, 100);
+const form = document.getElementById("contact-form");
+const success = document.getElementById("form-success");
 
-// ─── FORM
-const form = document.getElementById('contact-form');
-const successBox = document.getElementById('form-success');
-
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
   if (!form.checkValidity()) {
     form.reportValidity();
     return;
   }
-  form.style.display = 'none';
-  successBox.style.display = 'block';
+  form.style.display = "none";
+  success.style.display = "block";
 });
 </script>
 </body>
